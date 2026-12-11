@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+_stubs/
+.venv/
+data/*.csv
+results/*.png
